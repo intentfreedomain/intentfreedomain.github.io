@@ -1,0 +1,10 @@
+Contact: mailto:security@int.yt
+Contact: mailto:support@int.yt
+Contact: mailto:admin@int.yt
+Contact: https://int.yt/security.html
+Contact: https://int.yt/abuse.html
+Contact: https://int.yt/contact.html
+Expires: 2027-11-28T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://int.yt/.well-known/security.txt
+Policy: https://int.yt/acceptable-use.html
